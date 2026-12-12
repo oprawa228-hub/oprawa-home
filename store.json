@@ -1,6 +1,6 @@
-{"signature":"MEQCIEft7GbxUecE8meUyOPr8mKzDxlAmRmqZZEb6pj3KPIzAiB7kAKP2p7OolyViS5jqg/GguxPX5Y2MD6iXUg0Dr/IgA==","catalog":
+{"signature":"MEYCIQDbZin0+Y9jSgJpbJWM7B+czS8Iw6PK/SqkCs/l2DtnCwIhAI9a2VByXRLLt+gJYsr/i5k5E+zAhMD3mT6PUvUjX2+b","catalog":
 {
-  "revision": 1797108609,
+  "revision": 1797108845,
   "apps": [
     {
       "repo": "oprawa-twitch-tv",
@@ -63,16 +63,16 @@
       "icon": "lampa",
       "wall": 2,
       "package": "tv.oprawa.lampa.dev",
-      "tag": "v0.6.0-dev",
-      "version": "0.6.0-dev",
-      "code": 6,
+      "tag": "v0.7.1-dev",
+      "version": "0.7.1-dev",
+      "code": 8,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Lampa-Oprawa-TV-0.6.0-dev.apk",
-          "bytes": 18136623,
-          "sha256": "1d4b338624f56237cb3bbf4f573cfedc6608c22cca96a0990e0192089c8cea5f",
+          "file": "Lampa-Oprawa-TV-0.7.1-dev.apk",
+          "bytes": 16409222,
+          "sha256": "305241ce0a2805b31ee8199557d2d577e294cde2533bf60d2e1f7bb9930a212e",
           "minSdk": 26,
           "abis": []
         }
