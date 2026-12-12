@@ -167,6 +167,20 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/lampa-oprawa-tv/releases/download/v0.7.3-dev/Lampa-Oprawa-TV-0.7.3-dev.apk",
+            "digest": "sha256:abda9b2a4d42eae70e17318e12ea12d69c8316a9b35b3fc7733cecba976de5e9",
+            "name": "Lampa-Oprawa-TV-0.7.3-dev.apk",
+            "size": 16414230,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.7.3-dev"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/lampa-oprawa-tv/releases/download/v0.7.1-dev/Lampa-Oprawa-TV-0.7.1-dev.apk",
             "digest": "sha256:305241ce0a2805b31ee8199557d2d577e294cde2533bf60d2e1f7bb9930a212e",
             "name": "Lampa-Oprawa-TV-0.7.1-dev.apk",
