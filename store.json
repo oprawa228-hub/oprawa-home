@@ -1,7 +1,29 @@
-{"signature":"MEQCIGyzRF8t5v3ZKPHdx5Wdx6fWVHmSbm+FdJua1TcnIsDXAiB+/j/r8+qolP7b8vZLlNtdfXjFV95DhBsz3aAGyDtD5w==","catalog":
+{"signature":"MEQCIDBFBGW1bw+MVpGDr7q9WvyfDff1k1MTyAxil0YRC0p9AiB0HdY7tbFoRlN1PE18W/9pLvYQplUuBTFEfFPWFB1r7w==","catalog":
 {
-  "revision": 1797110328,
+  "revision": 1797114319,
   "apps": [
+    {
+      "repo": "oprawa-cinema",
+      "title": "Oprawa Cinema",
+      "about": "Фильмы через TorrServer, поиск раздач и афиша TMDB. Для первого входа отсканируй QR-код и дождись одобрения в Telegram.",
+      "icon": "lampa",
+      "wall": 3,
+      "package": "tv.oprawa.cinema",
+      "tag": "v0.1.0-preview.1",
+      "version": "0.1.0-preview.1",
+      "code": 1,
+      "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
+      "preview": true,
+      "files": [
+        {
+          "file": "Oprawa-Cinema-0.1.0-preview.1.apk",
+          "bytes": 5561810,
+          "sha256": "74dc5ea904458c7bf67b3fd1ea39fbe1f36fe38e1dd86fa40b183e43c31e516f",
+          "minSdk": 26,
+          "abis": []
+        }
+      ]
+    },
     {
       "repo": "oprawa-twitch-tv",
       "title": "Twitch · Oprawa TV",
