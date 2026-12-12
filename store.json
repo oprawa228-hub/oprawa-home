@@ -1,6 +1,6 @@
-{"signature":"MEUCIQDesyb1J7aBrNRJHQtGrbMRIBrLFTf9Pct+oOjbsI/+xAIgJ/RKWSv++TWEOXuv+2+OUpfMPBJGy2zGlnyqyntjvhI=","catalog":
+{"signature":"MEQCIAhKtUHFsiL9AvwKeub3Y8QFYe5512dQe+sdJdrSyJNFAiAluNth3qIWkkD3hTRCFHfOOW7up7UwxYycvOSBf0oz+Q==","catalog":
 {
-  "revision": 1797085701,
+  "revision": 1797086540,
   "apps": [
     {
       "repo": "oprawa-twitch-tv",
@@ -133,28 +133,6 @@
           "abis": [
             "x86"
           ]
-        }
-      ]
-    },
-    {
-      "repo": "twitch-tv-by-oprawa",
-      "title": "Twitch TV by Oprawa",
-      "about": "Ранний вариант клиента Twitch для ТВ. Устанавливается отдельно от двух других версий.",
-      "icon": "classic",
-      "wall": 1,
-      "package": "com.oprawa.twitchtv.test",
-      "tag": "v1.0.2",
-      "version": "1.0.2",
-      "code": 412,
-      "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
-      "preview": false,
-      "files": [
-        {
-          "file": "Twitch-TV-by-Oprawa-test.apk",
-          "bytes": 26859331,
-          "sha256": "85fb9ae79d9e0853a3c6e69358515138c56a21f5762fa885d2711dc9712a1ac3",
-          "minSdk": 21,
-          "abis": []
         }
       ]
     }
