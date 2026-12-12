@@ -1,6 +1,6 @@
-{"signature":"MEUCIQCExsm4kp5JhQECoCJriv3pjNubT5Z/z9fK0S4LaOVnUAIgRbpVfRorNSqF5hVHUmfZa4PTeojqi6nsEF0WCslMBMg=","catalog":
+{"signature":"MEYCIQCuCdbCTA+ra1lb+1bOywffJbG2GoFdmQqdU3DQCpCJkgIhAOR5WD/jJSL7khUhcwDpndMisrvc2Gm7vmv7e/JNk5p3","catalog":
 {
-  "revision": 1797104427,
+  "revision": 1797107412,
   "apps": [
     {
       "repo": "oprawa-twitch-tv",
@@ -53,6 +53,28 @@
             "x86",
             "x86_64"
           ]
+        }
+      ]
+    },
+    {
+      "repo": "lampa-oprawa-tv",
+      "title": "Lampa · Oprawa TV",
+      "about": "Своя медиатека, короткометражки Blender и плеер с настройками звука. Подключи свои источники в приложении.",
+      "icon": "lampa",
+      "wall": 2,
+      "package": "tv.oprawa.lampa.dev",
+      "tag": "v0.6.0-dev",
+      "version": "0.6.0-dev",
+      "code": 6,
+      "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
+      "preview": true,
+      "files": [
+        {
+          "file": "Lampa-Oprawa-TV-0.6.0-dev.apk",
+          "bytes": 18136623,
+          "sha256": "1d4b338624f56237cb3bbf4f573cfedc6608c22cca96a0990e0192089c8cea5f",
+          "minSdk": 26,
+          "abis": []
         }
       ]
     },
