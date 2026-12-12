@@ -1,6 +1,6 @@
-{"signature":"MEQCIAhKtUHFsiL9AvwKeub3Y8QFYe5512dQe+sdJdrSyJNFAiAluNth3qIWkkD3hTRCFHfOOW7up7UwxYycvOSBf0oz+Q==","catalog":
+{"signature":"MEQCIC0YDXOEv2iusMmqp4AfaEfh3ErE3hkEVRRxP1F6ymhyAiAlLQ7NUgcf4JkhVOb8sUm0lkVAdVIlkt3GeonTvCjdoQ==","catalog":
 {
-  "revision": 1797086540,
+  "revision": 1797091486,
   "apps": [
     {
       "repo": "oprawa-twitch-tv",
@@ -133,6 +133,28 @@
           "abis": [
             "x86"
           ]
+        }
+      ]
+    },
+    {
+      "repo": "oprawa-hub",
+      "title": "Oprawa Hub",
+      "about": "Погода, календарь, Notion и умный дом. Выбери нужные расширения и расставь карточки с пульта.",
+      "icon": "app",
+      "wall": 1,
+      "package": "tv.oprawa.hub",
+      "tag": "v1.0.0",
+      "version": "1.0.0",
+      "code": 1,
+      "certificate": "cf537f741b8e15ee811890e6b2291a6561cbb4dc8191eff0293c6fd0f1c4cc6e",
+      "preview": false,
+      "files": [
+        {
+          "file": "Oprawa-Hub-1.0.0.apk",
+          "bytes": 2898322,
+          "sha256": "9bde65af627435811ed33f1b736ede585d66c3d68e140fc9dbeb58662839e9bf",
+          "minSdk": 26,
+          "abis": []
         }
       ]
     }
