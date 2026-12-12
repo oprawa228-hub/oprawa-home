@@ -16,7 +16,8 @@
 
 В версии 1.2.0 на главной появилась кнопка с сумкой. С пульта нажми **↑ ← ← OK**. Выбери карточку и нажми **OK**. После загрузки снова нажми **OK** и подтверди установку в Android.
 
-- В каталоге есть [Twitch · Oprawa TV](https://github.com/oprawa228-hub/oprawa-twitch-tv), [OprawaTube](https://github.com/oprawa228-hub/kinozal-tv), [Twitch 2.0](https://github.com/oprawa228-hub/twitch-tv-2.0), [SmartTube by Oprawa](https://github.com/oprawa228-hub/smarttube-by-oprawa) и [Oprawa Hub](https://github.com/oprawa228-hub/oprawa-hub). Включены и предварительные выпуски.
+- В каталоге есть [Twitch · Oprawa TV](https://github.com/oprawa228-hub/oprawa-twitch-tv), [OprawaTube](https://github.com/oprawa228-hub/kinozal-tv), [Lampa · Oprawa TV](https://github.com/oprawa228-hub/lampa-oprawa-tv), [Twitch 2.0](https://github.com/oprawa228-hub/twitch-tv-2.0), [SmartTube by Oprawa](https://github.com/oprawa228-hub/smarttube-by-oprawa) и [Oprawa Hub](https://github.com/oprawa228-hub/oprawa-hub). Включены и предварительные выпуски.
+- Lampa устанавливается без входа в GitHub. Это универсальная тестовая сборка 0.6.0-dev с включённой отладкой. Доступны своя медиатека и подборка открытых короткометражек. Источники и сервер синхронизации каждый настраивает сам.
 - Oprawa Hub устанавливается отдельно. В нём есть погода, календарь, Notion и умный дом. Для запуска не нужно включать ряд виджетов «Домашний хаб» в лаунчере.
 - Магазин сам подбирает вариант APK для процессора. У установленного приложения есть кнопка «Открыть». При наличии совместимой новой версии появится «Обновить».
 - Если Android запросит разрешение для Oprawa Home и закроет лаунчер, открой его ещё раз. Он повторно проверит сохранённый файл.
