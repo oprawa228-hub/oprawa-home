@@ -1,0 +1,99 @@
+name: Public TV release index
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+    paths: ['store.json', '.github/workflows/tv-releases.yml']
+concurrency:
+  group: tv-release-index
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  index:
+    if: github.repository == 'oprawa228-hub/oprawa-home'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Collect public APK metadata for Oprawa Home
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, re, subprocess
+          
+          HOME = "oprawa228-hub/oprawa-home"
+          OUTPUT = "releases-v1.json"
+          
+          def api(path, body=None):
+              cmd = ["gh", "api", path]
+              if body is not None:
+                  cmd.extend(["--method", "PUT", "--input", "-"])
+              data = None if body is None else json.dumps(body).encode()
+              return json.loads(subprocess.check_output(cmd, input=data, timeout=60))
+          
+          def project(repo):
+              if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9.-]{0,80}", repo) or repo == "oprawa-home":
+                  raise ValueError("Unexpected repository")
+              path = "repos/oprawa228-hub/" + repo
+              rows = api(path + "/releases?per_page=100")
+              result = []
+              for r in sorted(rows,key=lambda x:x.get("published_at") or "",reverse=True):
+                  tag = r["tag_name"]
+                  if r["draft"] or not r["published_at"] or not re.fullmatch(r"v?\d[\w.-]{0,65}",tag,re.ASCII):
+                      continue
+                  assets = []
+                  for f in r["assets"]:
+                      name = f["name"]
+                      if not re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9._-]{0,155}\.apk",name):
+                          continue
+                      if re.search("personal|private|internal|unsigned|debug",name+" "+tag,re.I):
+                          continue
+                      if not re.fullmatch("sha256:[0-9a-f]{64}",f.get("digest") or ""):
+                          continue
+                      if f["state"]!="uploaded" or not 0 < f["size"] <= 268435456:
+                          continue
+                      expected = f"https://github.com/oprawa228-hub/{repo}/releases/download/{tag}/{name}"
+                      if f["browser_download_url"] != expected:
+                          continue
+                      assets.append({k:f[k] for k in ("name","state","digest","size","browser_download_url")})
+                  if assets:
+                      result.append(dict(tag_name=tag,draft=False,prerelease=r["prerelease"],assets=assets))
+                  if len(result) >= 8:
+                      break
+              return result
+          
+          def main():
+              root = "repos/" + HOME + "/contents/"
+              catalog = json.loads(base64.b64decode(api(root+"store.json")["content"]))["catalog"]
+              if not 1 <= len(catalog["apps"]) <= 50 or catalog.get("personal"):
+                  raise ValueError("Invalid catalog")
+              projects = {}
+              for item in catalog["apps"]:
+                  repo = item["repo"]
+                  projects[repo] = project(repo)
+                  if not projects[repo]:
+                      raise ValueError("No public APK in " + repo)
+              output = dict(schema=1, projects=projects)
+              data = (json.dumps(output,indent=2,sort_keys=True)+"\n").encode()
+              if len(data)>524288:
+                  raise ValueError("Release index too large")
+              if os.environ.get("GITHUB_REPOSITORY") != HOME or os.environ.get("GITHUB_ACTIONS") != "true":
+                  print(data.decode(),end="")
+                  return
+              request = dict(message="Update public TV releases",branch="main",content=base64.b64encode(data).decode())
+              listing = api(root.rstrip("/")+"?ref=main")
+              prior = next((x for x in listing if x["name"]==OUTPUT),None)
+              if prior:
+                  old = api(root+OUTPUT+"?ref=main")
+                  if base64.b64decode(old["content"])==data:
+                      print("Already up to date")
+                      return
+                  request["sha"] = old["sha"]
+              api(root+OUTPUT,request)
+              print("Published",len(projects),"projects")
+          
+          main()
+          PY
