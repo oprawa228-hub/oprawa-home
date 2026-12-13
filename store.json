@@ -1,6 +1,6 @@
-{"signature":"MEYCIQCtPVz5PpccakZS/0Z7NB67IATaV0DwJGmGnRSoyENJ1QIhAISoh36ieQZuv22KQrVTdObXzdDk0xeoT8MOCafKyGLA","catalog":
+{"signature":"MEYCIQD1jWaRGMmjPPOZNn0UZ+ENKConvba+Q57s22Z4CWITQgIhALtxoahwTW7cIzmOYaWMxDfVLuobNOEw0mJI9FKSLZdR","catalog":
 {
-  "revision": 1797191571,
+  "revision": 1797192858,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -74,108 +74,6 @@
             "armeabi-v7a",
             "x86",
             "x86_64"
-          ]
-        }
-      ]
-    },
-    {
-      "repo": "lampa-oprawa-tv",
-      "title": "Lampa · Oprawa TV",
-      "about": "Своя медиатека, короткометражки Blender и плеер с настройками звука. Подключи свои источники в приложении.",
-      "icon": "lampa",
-      "wall": 2,
-      "package": "tv.oprawa.lampa.dev",
-      "tag": "v0.7.3-dev",
-      "version": "0.7.3-dev",
-      "code": 10,
-      "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
-      "preview": true,
-      "files": [
-        {
-          "file": "Lampa-Oprawa-TV-0.7.3-dev.apk",
-          "bytes": 16414230,
-          "sha256": "abda9b2a4d42eae70e17318e12ea12d69c8316a9b35b3fc7733cecba976de5e9",
-          "minSdk": 26,
-          "abis": []
-        }
-      ]
-    },
-    {
-      "repo": "twitch-tv-2.0",
-      "title": "Twitch 2.0",
-      "about": "Вторая версия клиента Twitch с боковым меню, клипами и записями эфиров.",
-      "icon": "tw2",
-      "wall": 3,
-      "package": "com.oprawa.twitch20",
-      "tag": "v0.1.0-beta.13-preview.9",
-      "version": "0.1.0-beta.13-preview.9",
-      "code": 23,
-      "certificate": "f81f51fd47d318aaf79f1fe3c81159fe6eca405f881f4f0b19d097d1c4b006f7",
-      "preview": true,
-      "files": [
-        {
-          "file": "Twitch20-0.1.0-beta.13-preview.9.apk",
-          "bytes": 2916144,
-          "sha256": "161cabf5889bf9b00a131b6971487d860f9486479f16997b7592076ab5ab92c0",
-          "minSdk": 23,
-          "abis": [
-            "arm64-v8a",
-            "armeabi-v7a",
-            "x86",
-            "x86_64"
-          ]
-        }
-      ]
-    },
-    {
-      "repo": "smarttube-by-oprawa",
-      "title": "SmartTube by Oprawa",
-      "about": "Видео и прямые эфиры YouTube. Магазин подберёт сборку для процессора твоей приставки.",
-      "icon": "smart",
-      "wall": 0,
-      "package": "com.oprawa.smarttube.test",
-      "tag": "v32.70-oprawa.54-preview",
-      "version": "32.70-oprawa.54-preview",
-      "code": 2521,
-      "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
-      "preview": false,
-      "files": [
-        {
-          "file": "SmartTube_oprawa_32.70-oprawa.54-preview_arm64-v8a.apk",
-          "bytes": 35901424,
-          "sha256": "08ac65dd642372cb6d9dea94b94736fce3c8994a7df55eedf809926577404eec",
-          "minSdk": 21,
-          "abis": [
-            "arm64-v8a"
-          ]
-        },
-        {
-          "file": "SmartTube_oprawa_32.70-oprawa.54-preview_armeabi-v7a.apk",
-          "bytes": 33509964,
-          "sha256": "45e703ea62d442f611070329a110597d9b68fb1d819ee5d163f64fbb310f0a0a",
-          "minSdk": 21,
-          "abis": [
-            "armeabi-v7a"
-          ]
-        },
-        {
-          "file": "SmartTube_oprawa_32.70-oprawa.54-preview_universal.apk",
-          "bytes": 62224990,
-          "sha256": "beb2cf6cfaafeacb3001aad80623027c36d9b73b043b93f578d024e8416db4d7",
-          "minSdk": 21,
-          "abis": [
-            "arm64-v8a",
-            "armeabi-v7a",
-            "x86"
-          ]
-        },
-        {
-          "file": "SmartTube_oprawa_32.70-oprawa.54-preview_x86.apk",
-          "bytes": 36815982,
-          "sha256": "5a0d582f7cdadf614b61922e798535a34f0450cfbc800fd53acf8db597e87fa6",
-          "minSdk": 21,
-          "abis": [
-            "x86"
           ]
         }
       ]
