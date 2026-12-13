@@ -4,6 +4,27 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.17/KinozalTV-0.4.0-preview.17.apk",
+            "digest": "sha256:d87574171373cf26d4a8152f68898c69ab78d41fee53a11c1103160bab15918d",
+            "name": "KinozalTV-0.4.0-preview.17.apk",
+            "size": 7062250,
+            "state": "uploaded"
+          },
+          {
+            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.17/OprawaTube-0.4.0-preview.17.apk",
+            "digest": "sha256:d87574171373cf26d4a8152f68898c69ab78d41fee53a11c1103160bab15918d",
+            "name": "OprawaTube-0.4.0-preview.17.apk",
+            "size": 7062250,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.4.0-preview.17"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.16/KinozalTV-0.4.0-preview.16.apk",
             "digest": "sha256:6d8292c6670e033c44e135772df6f361e0255bdafba481a6e2d84a55583fd9d7",
             "name": "KinozalTV-0.4.0-preview.16.apk",
@@ -147,20 +168,6 @@
         "draft": false,
         "prerelease": true,
         "tag_name": "v0.4.0-preview.10"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.9/KinozalTV-0.4.0-preview.9.apk",
-            "digest": "sha256:5b3813006295f060d33baa6405eeb56d48bf1987ab718e21be39f81a4dd998db",
-            "name": "KinozalTV-0.4.0-preview.9.apk",
-            "size": 6945446,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.4.0-preview.9"
       }
     ],
     "oprawa-cinema": [
@@ -252,6 +259,20 @@
       }
     ],
     "oprawa-twitch-tv": [
+      {
+        "assets": [
+          {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-twitch-tv/releases/download/v1.7.1/Twitch-Oprawa-TV-1.7.1.apk",
+            "digest": "sha256:fb8241fbe9a6ead970d6ba127c85fb3a78fcbda591ba2f2ca014a180a5700f55",
+            "name": "Twitch-Oprawa-TV-1.7.1.apk",
+            "size": 3217696,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": false,
+        "tag_name": "v1.7.1"
+      },
       {
         "assets": [
           {
