@@ -1,6 +1,6 @@
-{"signature":"MEQCIG39+8dAL4a2ZYFISL60uYayarWaQdDCZmKlNZYCYiCQAiA1LivS4N1ZrRuvE+GUL5mpY/Xylp2l3r4sGZ9D0XfBSQ==","catalog":
+{"signature":"MEQCIC4p5mtA9gKsr9c7Qc+1p106e1tCDhO2dB++GX44QwihAiA/xlSykRN95T2gfyqEQGPSJcc2+GZyuMsDVgSdpxd6Sw==","catalog":
 {
-  "revision": 1797200163,
+  "revision": 1797200363,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -95,6 +95,28 @@
           "file": "Oprawa-Hub-1.2.0-preview.1.apk",
           "bytes": 9669776,
           "sha256": "c4b9335be5868c79f90ce5e0de4d2ca35b9c09efc3b5799153e0212d79d9376d",
+          "minSdk": 26,
+          "abis": []
+        }
+      ]
+    },
+    {
+      "repo": "oprawa-boosty",
+      "title": "Oprawa Boosty",
+      "about": "Видео и эфиры Boosty. Открытые записи можно смотреть сразу. Для просмотра по подписке войди в Boosty на телевизоре.",
+      "icon": "app",
+      "wall": 0,
+      "package": "tv.oprawa.boosty",
+      "tag": "v0.1.0-preview.1",
+      "version": "0.1.0-preview.1",
+      "code": 2,
+      "certificate": "cf21fb2ad83c596b024a503c24b6fac1b33d92eca7ca581ce1d83e24263793ca",
+      "preview": true,
+      "files": [
+        {
+          "file": "Oprawa-Boosty-0.1.0-preview.1.apk",
+          "bytes": 4561028,
+          "sha256": "72209b292be27c29e4c15b360623b7c11f3c9afe68b5baed152a83d0b278e445",
           "minSdk": 26,
           "abis": []
         }
