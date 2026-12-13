@@ -167,6 +167,20 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-cinema/releases/download/v0.1.0-preview.2/Oprawa-Cinema-0.1.0-preview.2.apk",
+            "digest": "sha256:e8e91145be966e58bc1f7b28ea36b09592b88b6de6a8834f8c6ea5c06f21cf89",
+            "name": "Oprawa-Cinema-0.1.0-preview.2.apk",
+            "size": 5568202,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.1.0-preview.2"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/oprawa-cinema/releases/download/v0.1.0-preview.1/Oprawa-Cinema-0.1.0-preview.1.apk",
             "digest": "sha256:74dc5ea904458c7bf67b3fd1ea39fbe1f36fe38e1dd86fa40b183e43c31e516f",
             "name": "Oprawa-Cinema-0.1.0-preview.1.apk",
