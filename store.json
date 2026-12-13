@@ -1,6 +1,6 @@
-{"signature":"MEUCIGQpqC0L3ci6jtWoldSjKot+KhhEgAApY+NoS1RcjIXjAiEA51LudNkkM45zOOyUrrg8CMAv57iblgso45BIKAfPpwA=","catalog":
+{"signature":"MEYCIQDwWL9iZASULyK1hZJ4n8INsgHdcdiBbnrPLglZiBcr4wIhAMOPzfne2Nz8bGxwC7GM8F/ohm3d9W9wtv/35pFE5uw+","catalog":
 {
-  "revision": 1797204126,
+  "revision": 1797206127,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -58,16 +58,16 @@
       "icon": "tube",
       "wall": 2,
       "package": "ru.oprawa.kinozal",
-      "tag": "v0.4.0-preview.16",
-      "version": "0.4.0-preview.16",
-      "code": 23,
+      "tag": "v0.4.0-preview.19",
+      "version": "0.4.0-preview.19",
+      "code": 26,
       "certificate": "d74ea91d6d45757d15c6dfd988cdfedd4f267e7bc358b5c78136e9450ff7c1d7",
       "preview": true,
       "files": [
         {
-          "file": "OprawaTube-0.4.0-preview.16.apk",
-          "bytes": 7045866,
-          "sha256": "6d8292c6670e033c44e135772df6f361e0255bdafba481a6e2d84a55583fd9d7",
+          "file": "OprawaTube-0.4.0-preview.19.apk",
+          "bytes": 7095018,
+          "sha256": "eeea727357ba9c4de5ee84be0db8f57b3b5ce2416df48da382d538a83c07f88f",
           "minSdk": 26,
           "abis": [
             "arm64-v8a",
@@ -107,16 +107,16 @@
       "icon": "app",
       "wall": 0,
       "package": "tv.oprawa.boosty",
-      "tag": "v0.1.0-preview.1",
-      "version": "0.1.0-preview.1",
-      "code": 2,
+      "tag": "v0.1.0-preview.4",
+      "version": "0.1.0-preview.4",
+      "code": 5,
       "certificate": "cf21fb2ad83c596b024a503c24b6fac1b33d92eca7ca581ce1d83e24263793ca",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Boosty-0.1.0-preview.1.apk",
-          "bytes": 4561028,
-          "sha256": "72209b292be27c29e4c15b360623b7c11f3c9afe68b5baed152a83d0b278e445",
+          "file": "Oprawa-Boosty-0.1.0-preview.4.apk",
+          "bytes": 4593930,
+          "sha256": "625bee838dd7aba8689f378e2cf6680a368a6194415a7cabd57ea1108683e30a",
           "minSdk": 26,
           "abis": []
         }
