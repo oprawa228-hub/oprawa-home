@@ -170,22 +170,6 @@
         "tag_name": "v0.4.0-preview.12"
       }
     ],
-    "oprawa-ants": [
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-ants/releases/download/v0.1.0-preview.1/Oprawa-Ants-0.1.0-preview.1.apk",
-            "digest": "sha256:5cf8c7cd4fa3ad8b14f57d49071eb1746e82f97bfbe0afe89a4b9349506c1ae1",
-            "name": "Oprawa-Ants-0.1.0-preview.1.apk",
-            "size": 5616711,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.1.0-preview.1"
-      }
-    ],
     "oprawa-boosty": [
       {
         "assets": [
