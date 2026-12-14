@@ -1,6 +1,6 @@
-{"signature":"MEUCIQD0ibLZ+mw92ZacIRktN3PODkXqrjsu9oqq0Mur+gh4xwIgR8DNEndvcajkpWePpq/03Tz6QTH2UmLIB4qUcIsTomo=","catalog":
+{"signature":"MEUCIQDCVlwGt+jRQHct0fm0J7mC6qVJlImKpvKCEqHcC2p4AgIgfiVg1I0lNauTbVauHsVMJAOK79OOW6llvEZlVeZLjbw=","catalog":
 {
-  "revision": 1797285952,
+  "revision": 1797287693,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -58,16 +58,16 @@
       "icon": "tube",
       "wall": 2,
       "package": "ru.oprawa.kinozal",
-      "tag": "v0.4.0-preview.24",
-      "version": "0.4.0-preview.24",
-      "code": 31,
+      "tag": "v0.4.0-preview.25",
+      "version": "0.4.0-preview.25",
+      "code": 32,
       "certificate": "d74ea91d6d45757d15c6dfd988cdfedd4f267e7bc358b5c78136e9450ff7c1d7",
       "preview": true,
       "files": [
         {
-          "file": "OprawaTube-0.4.0-preview.24.apk",
+          "file": "OprawaTube-0.4.0-preview.25.apk",
           "bytes": 7251890,
-          "sha256": "4080283128ddaad7ba027bc2beb4993c1df5626166bdbff99e4375b8414b0c6f",
+          "sha256": "56b6b92e5e1fc7c4aaa641b0f21a2dcbe2b1e9fe303d1108d13aa825920296cc",
           "minSdk": 26,
           "abis": [
             "arm64-v8a",
