@@ -1,6 +1,6 @@
-{"signature":"MEQCIBvMzJxj+ORlqNDNUvkmgI9wVBONaoMH+zx1Mhk3vfbUAiA6DJP3hTl7pEOTQbSLT+Pko5RTxZxC4vaRXj1RjfeENQ==","catalog":
+{"signature":"MEUCID00LssuMS9svFwxP73D9ER3LVaazLN3mZaPxW6m9W+HAiEA5kQYOLltIDxeUyMAYBoOVadn1rI292f0INQB4u3EpQg=","catalog":
 {
-  "revision": 1797206771,
+  "revision": 1797208237,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -117,28 +117,6 @@
           "file": "Oprawa-Boosty-0.1.0-preview.4.apk",
           "bytes": 4593930,
           "sha256": "625bee838dd7aba8689f378e2cf6680a368a6194415a7cabd57ea1108683e30a",
-          "minSdk": 26,
-          "abis": []
-        }
-      ]
-    },
-    {
-      "repo": "oprawa-ants",
-      "title": "Oprawa Ants",
-      "about": "Живой муравейник. Следите за рабочими, подбрасывайте ягоды и наблюдайте, как растут подземные залы. Работает без интернета.",
-      "icon": "app",
-      "wall": 1,
-      "package": "tv.oprawa.ants",
-      "tag": "v0.1.0-preview.1",
-      "version": "0.1.0-preview.1",
-      "code": 1,
-      "certificate": "aaba1231afbcbd87364ca0a4aa3004aa079f277195ef916d1e68582f06dc0371",
-      "preview": true,
-      "files": [
-        {
-          "file": "Oprawa-Ants-0.1.0-preview.1.apk",
-          "bytes": 5616711,
-          "sha256": "5cf8c7cd4fa3ad8b14f57d49071eb1746e82f97bfbe0afe89a4b9349506c1ae1",
           "minSdk": 26,
           "abis": []
         }
