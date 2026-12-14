@@ -4,6 +4,27 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.20/KinozalTV-0.4.0-preview.20.apk",
+            "digest": "sha256:bc520655775966c3b7c6d1d15facadda900ada862c2508ca2ec21dd3adf38708",
+            "name": "KinozalTV-0.4.0-preview.20.apk",
+            "size": 7251890,
+            "state": "uploaded"
+          },
+          {
+            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.20/OprawaTube-0.4.0-preview.20.apk",
+            "digest": "sha256:bc520655775966c3b7c6d1d15facadda900ada862c2508ca2ec21dd3adf38708",
+            "name": "OprawaTube-0.4.0-preview.20.apk",
+            "size": 7251890,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.4.0-preview.20"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.19/KinozalTV-0.4.0-preview.19.apk",
             "digest": "sha256:eeea727357ba9c4de5ee84be0db8f57b3b5ce2416df48da382d538a83c07f88f",
             "name": "KinozalTV-0.4.0-preview.19.apk",
@@ -147,27 +168,6 @@
         "draft": false,
         "prerelease": true,
         "tag_name": "v0.4.0-preview.13"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.12/KinozalTV-0.4.0-preview.12.apk",
-            "digest": "sha256:14464f542babe79c92ba86cbb276c814454657f9eb1e28854d5998090706f55f",
-            "name": "KinozalTV-0.4.0-preview.12.apk",
-            "size": 7013102,
-            "state": "uploaded"
-          },
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/kinozal-tv/releases/download/v0.4.0-preview.12/OprawaTube-0.4.0-preview.12.apk",
-            "digest": "sha256:14464f542babe79c92ba86cbb276c814454657f9eb1e28854d5998090706f55f",
-            "name": "OprawaTube-0.4.0-preview.12.apk",
-            "size": 7013102,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.4.0-preview.12"
       }
     ],
     "oprawa-boosty": [
