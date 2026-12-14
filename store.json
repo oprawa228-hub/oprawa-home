@@ -1,6 +1,6 @@
-{"signature":"MEUCID00LssuMS9svFwxP73D9ER3LVaazLN3mZaPxW6m9W+HAiEA5kQYOLltIDxeUyMAYBoOVadn1rI292f0INQB4u3EpQg=","catalog":
+{"signature":"MEUCIQCpV27IwTW6o5mHI1Z8lz/+jmXghhDLLvWywRMTokJTpgIgHG/7EUtOmv1iJTiCVu7vBurjo780GJ8A1LxCv0wjQlY=","catalog":
 {
-  "revision": 1797208237,
+  "revision": 1797208411,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -107,16 +107,16 @@
       "icon": "app",
       "wall": 0,
       "package": "tv.oprawa.boosty",
-      "tag": "v0.1.0-preview.4",
-      "version": "0.1.0-preview.4",
-      "code": 5,
+      "tag": "v0.2.0-preview.2",
+      "version": "0.2.0-preview.2",
+      "code": 7,
       "certificate": "cf21fb2ad83c596b024a503c24b6fac1b33d92eca7ca581ce1d83e24263793ca",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Boosty-0.1.0-preview.4.apk",
-          "bytes": 4593930,
-          "sha256": "625bee838dd7aba8689f378e2cf6680a368a6194415a7cabd57ea1108683e30a",
+          "file": "Oprawa-Boosty-0.2.0-preview.2.apk",
+          "bytes": 1987769,
+          "sha256": "51b6fb933d68a22a7e9d716b2daa47b4ce2653c3974b1ffaf52357509a48dc5b",
           "minSdk": 26,
           "abis": []
         }
