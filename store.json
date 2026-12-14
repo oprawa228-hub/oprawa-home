@@ -1,6 +1,6 @@
-{"signature":"MEUCIGwB7iVoCSBpC7ecgoWYMqIVwdtf3fHmJxvEhuxIBNllAiEAzbq/08yANpyqCoKB5E1AcoCKOPlLBX+/+rZSpVJTo/w=","catalog":
+{"signature":"MEYCIQCoaT977IZE91YT2YmmGUbQPso5Z7Dqwkm58uZe14LHVAIhAK8ftjcBDLQdJ7ly5Ee33/2sZG7u8oPXy2p00XEa5lAm","catalog":
 {
-  "revision": 1797228456,
+  "revision": 1797266527,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -9,16 +9,16 @@
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.9",
-      "version": "0.1.0-preview.9",
-      "code": 9,
+      "tag": "v0.1.0-preview.11",
+      "version": "0.1.0-preview.11",
+      "code": 11,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.9.apk",
-          "bytes": 5883986,
-          "sha256": "2ff8604163be7ce172b96dd6e089cda0845158aa63355c2d6b230f0e221a9b0b",
+          "file": "Oprawa-Cinema-0.1.0-preview.11.apk",
+          "bytes": 5888606,
+          "sha256": "58094c3e075bdec56115d45d46fe0e4a1ba7bd2fb2b660a832d1bbd50b29aa3c",
           "minSdk": 26,
           "abis": []
         }
@@ -31,16 +31,16 @@
       "icon": "twitch",
       "wall": 4,
       "package": "com.oprawa.twitchhome",
-      "tag": "v1.7.3",
-      "version": "1.7.3",
-      "code": 12,
+      "tag": "v1.7.4",
+      "version": "1.7.4",
+      "code": 13,
       "certificate": "f279685ab8596a6573a1cd776e501c2b6e182762a45f72ea2e038ee921a43a57",
       "preview": false,
       "files": [
         {
-          "file": "Twitch-Oprawa-TV-1.7.3.apk",
-          "bytes": 3510671,
-          "sha256": "663de559909195e81fa3736183127f2818810502370b5847d2aa729180414048",
+          "file": "Twitch-Oprawa-TV-1.7.4.apk",
+          "bytes": 3527049,
+          "sha256": "9b609635fe6dd4fd8ac2f556b9457eafb9a873b6c8befb38e51a832e87989824",
           "minSdk": 23,
           "abis": [
             "arm64-v8a",
@@ -58,16 +58,16 @@
       "icon": "tube",
       "wall": 2,
       "package": "ru.oprawa.kinozal",
-      "tag": "v0.4.0-preview.21",
-      "version": "0.4.0-preview.21",
-      "code": 28,
+      "tag": "v0.4.0-preview.22",
+      "version": "0.4.0-preview.22",
+      "code": 29,
       "certificate": "d74ea91d6d45757d15c6dfd988cdfedd4f267e7bc358b5c78136e9450ff7c1d7",
       "preview": true,
       "files": [
         {
-          "file": "OprawaTube-0.4.0-preview.21.apk",
+          "file": "OprawaTube-0.4.0-preview.22.apk",
           "bytes": 7251890,
-          "sha256": "55acc508095473cc825200ca35cb5a07f49ad5468ea7a2ed6241befbd803ef58",
+          "sha256": "1b9fc3b1a684f603a248211ba328b5294bdbd01a43cbcff9c6f2a68ffdba0b35",
           "minSdk": 26,
           "abis": [
             "arm64-v8a",
@@ -85,16 +85,16 @@
       "icon": "app",
       "wall": 1,
       "package": "tv.oprawa.hub",
-      "tag": "v1.2.0-preview.1",
-      "version": "1.2.0-preview.1",
-      "code": 3,
+      "tag": "v1.3.0-preview.2",
+      "version": "1.3.0-preview.2",
+      "code": 6,
       "certificate": "cf537f741b8e15ee811890e6b2291a6561cbb4dc8191eff0293c6fd0f1c4cc6e",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Hub-1.2.0-preview.1.apk",
-          "bytes": 9669776,
-          "sha256": "c4b9335be5868c79f90ce5e0de4d2ca35b9c09efc3b5799153e0212d79d9376d",
+          "file": "Oprawa-Hub-1.3.0-preview.2.apk",
+          "bytes": 9830380,
+          "sha256": "444e4eacb4089ee4db1a159e781adb4d3b00d7e4be7bce2cee9137d929f844ef",
           "minSdk": 26,
           "abis": []
         }
@@ -129,16 +129,16 @@
       "icon": "app",
       "wall": 0,
       "package": "tv.oprawa.boosty2",
-      "tag": "v2.0.0-preview.7",
-      "version": "2.0.0-preview.7",
-      "code": 8,
+      "tag": "v2.0.0-preview.8",
+      "version": "2.0.0-preview.8",
+      "code": 9,
       "certificate": "f41fb1eb990a5efcc913876c9ce0cd85ee1da8f0a6c46a5b9613352f870772f9",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Boosty-2.0.0-preview.7.apk",
-          "bytes": 4018372,
-          "sha256": "d025121d31c8c382d33a4ad7b952a193f4120208551943a8fbeabf89ea0678d8",
+          "file": "Oprawa-Boosty-2.0.0-preview.8.apk",
+          "bytes": 4020020,
+          "sha256": "2164d0a91a0b9d9303bdc8ca7142381f137a7c4167f35ed744aa6db554ec83ab",
           "minSdk": 26,
           "abis": []
         }
@@ -151,16 +151,16 @@
       "icon": "app",
       "wall": 1,
       "package": "tv.oprawa.tabs",
-      "tag": "v0.1.0-preview.1",
-      "version": "0.1.0-preview.1",
-      "code": 1,
+      "tag": "v0.1.0-preview.2",
+      "version": "0.1.0-preview.2",
+      "code": 2,
       "certificate": "a1be60d866b894aad2f3efd5c0d2cdde69676010df562e534bb2e3eb6600663e",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Tabs-0.1.0-preview.1.apk",
-          "bytes": 4278281,
-          "sha256": "3844ef0d08eccbb28ace821f291e871da9ac1e7de08b0d1f5980689e2ba53126",
+          "file": "Oprawa-Tabs-0.1.0-preview.2.apk",
+          "bytes": 4282377,
+          "sha256": "aabbba7d3a9db823afd3ed7378c2adcf7bf105ffc5435cdfe818345b27f1fe52",
           "minSdk": 26,
           "abis": []
         }
