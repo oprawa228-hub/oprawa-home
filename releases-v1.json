@@ -436,6 +436,20 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-twitch-tv/releases/download/v1.7.3/Twitch-Oprawa-TV-1.7.3.apk",
+            "digest": "sha256:663de559909195e81fa3736183127f2818810502370b5847d2aa729180414048",
+            "name": "Twitch-Oprawa-TV-1.7.3.apk",
+            "size": 3510671,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": false,
+        "tag_name": "v1.7.3"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/oprawa-twitch-tv/releases/download/v1.7.2/Twitch-Oprawa-TV-1.7.2.apk",
             "digest": "sha256:8e44f6a433c1d9cafc680ef9c4451e1799e85ab4c18d4f727fd45bd3fe770762",
             "name": "Twitch-Oprawa-TV-1.7.2.apk",
@@ -530,20 +544,6 @@
         "draft": false,
         "prerelease": false,
         "tag_name": "v1.3.0"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-twitch-tv/releases/download/v1.0.0/Twitch-Oprawa-TV-1.0.0.apk",
-            "digest": "sha256:a7aef633683334485a65478a53c030b8a3090654586e89733844bf0278470bfc",
-            "name": "Twitch-Oprawa-TV-1.0.0.apk",
-            "size": 3151017,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": false,
-        "tag_name": "v1.0.0"
       }
     ]
   },
