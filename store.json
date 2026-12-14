@@ -1,6 +1,6 @@
-{"signature":"MEYCIQDtEPOGAQvdkREEjSLN6byZFdju7d8QSjt10f2inBYrlgIhAKAFJSC+8Dop2WKLixZtF0XxShDNSvTtrpvPuj1/VwMK","catalog":
+{"signature":"MEYCIQD4WONK8ypvaTsPDFm8UwQhwQaaIVNIHFYGRjtrCmbHEgIhAJ4w6GSXsH/TKYQUk2b4aEMtNwuLmLu6dcuf7fapekRH","catalog":
 {
-  "revision": 1797214947,
+  "revision": 1797219636,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -125,20 +125,20 @@
     {
       "repo": "oprawa-boosty2",
       "title": "Boosty 2.0",
-      "about": "Сайт Boosty с плеером и курсором для пульта. Удерживайте ОК для меню. Ставится рядом с прежней версией. Войти нужно заново.",
+      "about": "Лента и подписки с пульта. ОК открывает видео, стрелка вверх меняет качество. Если видео идёт рывками, попробуйте 480p. Устанавливается рядом с прежним Boosty.",
       "icon": "app",
       "wall": 0,
       "package": "tv.oprawa.boosty2",
-      "tag": "v2.0.0-preview.1",
-      "version": "2.0.0-preview.1",
-      "code": 2,
+      "tag": "v2.0.0-preview.3",
+      "version": "2.0.0-preview.3",
+      "code": 4,
       "certificate": "f41fb1eb990a5efcc913876c9ce0cd85ee1da8f0a6c46a5b9613352f870772f9",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Boosty-2.0.0-preview.1.apk",
-          "bytes": 134432,
-          "sha256": "6e2acaa0ab399406291111de1fdb9da29131aa05a3ba449cc3dcd552f1417607",
+          "file": "Oprawa-Boosty-2.0.0-preview.3.apk",
+          "bytes": 194283,
+          "sha256": "e1d54015dc83b157b3e0feabf7e32fa41380cbfc4e3470e75b01a9b0dce49b20",
           "minSdk": 26,
           "abis": []
         }
