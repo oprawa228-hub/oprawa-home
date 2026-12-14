@@ -20,7 +20,7 @@
 2. Нажми → или OK для перехода к действию. Ещё одно OK запустит приложение или начнёт загрузку. Перед установкой подтверди действие в Android.
 3. Нажми ← или «Назад», чтобы вернуться к выбранной карточке. «Назад» из списка возвращает в настройки.
 
-- В каталоге есть [Oprawa Cinema](https://github.com/oprawa228-hub/oprawa-cinema), [Twitch · Oprawa TV](https://github.com/oprawa228-hub/oprawa-twitch-tv), [OprawaTube](https://github.com/oprawa228-hub/kinozal-tv), [Oprawa Hub](https://github.com/oprawa228-hub/oprawa-hub) и [Oprawa Boosty](https://github.com/oprawa228-hub/oprawa-boosty). После обновления списка доступен также [Oprawa Ants](https://github.com/oprawa228-hub/oprawa-ants). Включены и предварительные выпуски.
+- В каталоге есть [Oprawa Cinema](https://github.com/oprawa228-hub/oprawa-cinema), [Twitch · Oprawa TV](https://github.com/oprawa228-hub/oprawa-twitch-tv), [OprawaTube](https://github.com/oprawa228-hub/kinozal-tv), [Oprawa Hub](https://github.com/oprawa228-hub/oprawa-hub) и [Oprawa Boosty](https://github.com/oprawa228-hub/oprawa-boosty). Включены и предварительные выпуски.
 - В Oprawa Boosty QR открывает блог или запись на телефоне. Вход на телевизоре выполняется отдельно через сайт Boosty.
 - Для входа в Oprawa Cinema откройте QR-код на телевизоре и подтвердите вход через Telegram. Для нового пользователя потребуется одобрение владельца.
 - Oprawa Hub устанавливается отдельно. В нём есть погода, календарь, Notion и умный дом.
