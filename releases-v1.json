@@ -190,6 +190,20 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-boosty2/releases/download/v2.0.0-preview.3/Oprawa-Boosty-2.0.0-preview.3.apk",
+            "digest": "sha256:e1d54015dc83b157b3e0feabf7e32fa41380cbfc4e3470e75b01a9b0dce49b20",
+            "name": "Oprawa-Boosty-2.0.0-preview.3.apk",
+            "size": 194283,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v2.0.0-preview.3"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/oprawa-boosty2/releases/download/v2.0.0-preview.1/Oprawa-Boosty-2.0.0-preview.1.apk",
             "digest": "sha256:6e2acaa0ab399406291111de1fdb9da29131aa05a3ba449cc3dcd552f1417607",
             "name": "Oprawa-Boosty-2.0.0-preview.1.apk",
