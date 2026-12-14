@@ -1,6 +1,6 @@
-{"signature":"MEQCIBpxr0uuodeWpPTu7g0IoXoGOZvI98xM8IGZY15rOgPBAiAhFddfVRA2LC8v5BnkZVXberirx1/yULBuALY85QmZKg==","catalog":
+{"signature":"MEQCIHmSZ+1Qxq+S26NziDjWsPEvRLOjSu8cKYVV8IBdzHtzAiBQBoY0X2oBbbFzXtfNNWvRuUsg/BZpCl5xLyi3EA616g==","catalog":
 {
-  "revision": 1797222648,
+  "revision": 1797224703,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -125,20 +125,20 @@
     {
       "repo": "oprawa-boosty2",
       "title": "Boosty 2.0",
-      "about": "Нативный плеер Media3, лента и подписки для ТВ. Стрелка вверх меняет качество, вниз открывает параметры просмотра. Установите поверх Boosty 2.0.",
+      "about": "Нативный каталог и плеер Oprawa. ОК открывает панель, ↑ — шкалу. Для выбора качества нажмите вправо от паузы и ОК. Установите поверх Boosty 2.0.",
       "icon": "app",
       "wall": 0,
       "package": "tv.oprawa.boosty2",
-      "tag": "v2.0.0-preview.4",
-      "version": "2.0.0-preview.4",
-      "code": 5,
+      "tag": "v2.0.0-preview.5",
+      "version": "2.0.0-preview.5",
+      "code": 6,
       "certificate": "f41fb1eb990a5efcc913876c9ce0cd85ee1da8f0a6c46a5b9613352f870772f9",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Boosty-2.0.0-preview.4.apk",
-          "bytes": 3822273,
-          "sha256": "566309d2fe3c2282b01d2b9ed71f4c982fa52d4ca9103a47d37a19b299e481ed",
+          "file": "Oprawa-Boosty-2.0.0-preview.5.apk",
+          "bytes": 3895742,
+          "sha256": "c9d9cec153fcca829010b20054a4e8ed256a9c6ef4f841c73ea6c31903d3cc30",
           "minSdk": 26,
           "abis": []
         }
