@@ -1,6 +1,6 @@
-{"signature":"MEQCIDhL2n19ALrlvETKW01wBBrGXNPzP3n4pfi0v4xGZjcBAiBxbYTJUFgxETeGYRmScYNOgYy4gY8JS3pf1zBxR7BKLA==","catalog":
+{"signature":"MEQCICyl1VYTU8CiQx/Gipy2mw3yRtPSb1q3PfOg0a4MiR3UAiBfL56UQj1+8CNgX86ZzN9IvrNUXQ5N2izSy3aowcfSig==","catalog":
 {
-  "revision": 1797224743,
+  "revision": 1797225819,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -31,16 +31,16 @@
       "icon": "twitch",
       "wall": 4,
       "package": "com.oprawa.twitchhome",
-      "tag": "v1.7.2",
-      "version": "1.7.2",
-      "code": 11,
+      "tag": "v1.7.3",
+      "version": "1.7.3",
+      "code": 12,
       "certificate": "f279685ab8596a6573a1cd776e501c2b6e182762a45f72ea2e038ee921a43a57",
       "preview": false,
       "files": [
         {
-          "file": "Twitch-Oprawa-TV-1.7.2.apk",
-          "bytes": 3510665,
-          "sha256": "8e44f6a433c1d9cafc680ef9c4451e1799e85ab4c18d4f727fd45bd3fe770762",
+          "file": "Twitch-Oprawa-TV-1.7.3.apk",
+          "bytes": 3510671,
+          "sha256": "663de559909195e81fa3736183127f2818810502370b5847d2aa729180414048",
           "minSdk": 23,
           "abis": [
             "arm64-v8a",
