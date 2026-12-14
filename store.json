@@ -1,6 +1,6 @@
-{"signature":"MEUCICj/YcnoeUa3YGGBAO2qJi+elfxYsVz9d9yalfcyKe/LAiEAqtLGT3QpwimIsWXPR5b67D7WCHeRa0grtG4ZYs7PM1c=","catalog":
+{"signature":"MEUCIEhAfufR38vWxztYBOEBxvAe/5hWnUgq1clIluEFjaPIAiEA9AKstpc9AeRk9zlxagO4Eqp/9owmw5b4aYS+CchrSSc=","catalog":
 {
-  "revision": 1797209848,
+  "revision": 1797211792,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -117,6 +117,28 @@
           "file": "Oprawa-Boosty-0.2.0-preview.2.apk",
           "bytes": 1987769,
           "sha256": "51b6fb933d68a22a7e9d716b2daa47b4ce2653c3974b1ffaf52357509a48dc5b",
+          "minSdk": 26,
+          "abis": []
+        }
+      ]
+    },
+    {
+      "repo": "oprawa-boosty2",
+      "title": "Boosty 2.0",
+      "about": "Сайт Boosty с плеером и курсором для пульта. Удерживайте ОК для меню. Ставится рядом с прежней версией. Войти нужно заново.",
+      "icon": "app",
+      "wall": 0,
+      "package": "tv.oprawa.boosty2",
+      "tag": "v2.0.0-preview.1",
+      "version": "2.0.0-preview.1",
+      "code": 2,
+      "certificate": "f41fb1eb990a5efcc913876c9ce0cd85ee1da8f0a6c46a5b9613352f870772f9",
+      "preview": true,
+      "files": [
+        {
+          "file": "Oprawa-Boosty-2.0.0-preview.1.apk",
+          "bytes": 134432,
+          "sha256": "6e2acaa0ab399406291111de1fdb9da29131aa05a3ba449cc3dcd552f1417607",
           "minSdk": 26,
           "abis": []
         }
