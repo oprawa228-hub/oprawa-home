@@ -184,62 +184,6 @@
         "draft": false,
         "prerelease": true,
         "tag_name": "v0.2.0-preview.2"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-boosty/releases/download/v0.2.0-preview.1/Oprawa-Boosty-0.2.0-preview.1.apk",
-            "digest": "sha256:39f3abb84a2639b959f07f4403b1094e98df9d1d60aa6390c92cc574059b33f2",
-            "name": "Oprawa-Boosty-0.2.0-preview.1.apk",
-            "size": 4606356,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.2.0-preview.1"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-boosty/releases/download/v0.1.0-preview.4/Oprawa-Boosty-0.1.0-preview.4.apk",
-            "digest": "sha256:625bee838dd7aba8689f378e2cf6680a368a6194415a7cabd57ea1108683e30a",
-            "name": "Oprawa-Boosty-0.1.0-preview.4.apk",
-            "size": 4593930,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.1.0-preview.4"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-boosty/releases/download/v0.1.0-preview.2/Oprawa-Boosty-0.1.0-preview.2.apk",
-            "digest": "sha256:3b733047766dbb6e1615d4218203b17fcbf2542641dc37053c9d440ca4bbd096",
-            "name": "Oprawa-Boosty-0.1.0-preview.2.apk",
-            "size": 4577481,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.1.0-preview.2"
-      },
-      {
-        "assets": [
-          {
-            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-boosty/releases/download/v0.1.0-preview.1/Oprawa-Boosty-0.1.0-preview.1.apk",
-            "digest": "sha256:72209b292be27c29e4c15b360623b7c11f3c9afe68b5baed152a83d0b278e445",
-            "name": "Oprawa-Boosty-0.1.0-preview.1.apk",
-            "size": 4561028,
-            "state": "uploaded"
-          }
-        ],
-        "draft": false,
-        "prerelease": true,
-        "tag_name": "v0.1.0-preview.1"
       }
     ],
     "oprawa-cinema": [
