@@ -388,6 +388,22 @@
         "tag_name": "v1.0.0"
       }
     ],
+    "oprawa-tabs": [
+      {
+        "assets": [
+          {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-tabs/releases/download/v0.1.0-preview.1/Oprawa-Tabs-0.1.0-preview.1.apk",
+            "digest": "sha256:3844ef0d08eccbb28ace821f291e871da9ac1e7de08b0d1f5980689e2ba53126",
+            "name": "Oprawa-Tabs-0.1.0-preview.1.apk",
+            "size": 4278281,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.1.0-preview.1"
+      }
+    ],
     "oprawa-twitch-tv": [
       {
         "assets": [
