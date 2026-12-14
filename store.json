@@ -1,6 +1,6 @@
-{"signature":"MEYCIQD4WONK8ypvaTsPDFm8UwQhwQaaIVNIHFYGRjtrCmbHEgIhAJ4w6GSXsH/TKYQUk2b4aEMtNwuLmLu6dcuf7fapekRH","catalog":
+{"signature":"MEYCIQD1UA1860gA2uB88w5YMtBqiLcikhcl+Psu6I9eXc31NgIhAKKF3zDqYQXAW9H8Jvo1pooaMhd3S7jgz/LGEce9sYg5","catalog":
 {
-  "revision": 1797219636,
+  "revision": 1797221119,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -139,6 +139,28 @@
           "file": "Oprawa-Boosty-2.0.0-preview.3.apk",
           "bytes": 194283,
           "sha256": "e1d54015dc83b157b3e0feabf7e32fa41380cbfc4e3470e75b01a9b0dce49b20",
+          "minSdk": 26,
+          "abis": []
+        }
+      ]
+    },
+    {
+      "repo": "oprawa-tabs",
+      "title": "Oprawa Tabs",
+      "about": "Гитарные табы и аккорды с пульта. Откройте Guitar Pro с телефона по QR-коду или найдите песню на Песни.ру. Замедляйте и повторяйте сложные такты.",
+      "icon": "app",
+      "wall": 1,
+      "package": "tv.oprawa.tabs",
+      "tag": "v0.1.0-preview.1",
+      "version": "0.1.0-preview.1",
+      "code": 1,
+      "certificate": "a1be60d866b894aad2f3efd5c0d2cdde69676010df562e534bb2e3eb6600663e",
+      "preview": true,
+      "files": [
+        {
+          "file": "Oprawa-Tabs-0.1.0-preview.1.apk",
+          "bytes": 4278281,
+          "sha256": "3844ef0d08eccbb28ace821f291e871da9ac1e7de08b0d1f5980689e2ba53126",
           "minSdk": 26,
           "abis": []
         }
