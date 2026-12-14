@@ -1,6 +1,6 @@
-{"signature":"MEUCIEd9/fGPCQiE+Pmrl+NQ4PS0JpHvI/MLu8nhOn4RMibDAiEAjKO3EkX9hAnsAY8u8IDXmX1I82S+0tgeXUFMi5Q1WFg=","catalog":
+{"signature":"MEUCIQCjSJSLjVr1f7SfIysBUW/8swMZF+rDz7dDREO5qrcq+wIgbS0aE8av9msyM8MITfG6YZJDkPc7cX8V0HoIYXRQ43k=","catalog":
 {
-  "revision": 1797226103,
+  "revision": 1797226279,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -125,20 +125,20 @@
     {
       "repo": "oprawa-boosty2",
       "title": "Boosty 2.0",
-      "about": "Нативный каталог и плеер Oprawa. ОК открывает панель, ↑ — шкалу. Для выбора качества нажмите вправо от паузы и ОК. Установите поверх Boosty 2.0.",
+      "about": "Лента и подписки загружаются напрямую. В плеере «Авто» поддерживает до 1080p. Для смены качества нажмите ОК, → и ОК. Установите поверх Boosty 2.0.",
       "icon": "app",
       "wall": 0,
       "package": "tv.oprawa.boosty2",
-      "tag": "v2.0.0-preview.5",
-      "version": "2.0.0-preview.5",
-      "code": 6,
+      "tag": "v2.0.0-preview.6",
+      "version": "2.0.0-preview.6",
+      "code": 7,
       "certificate": "f41fb1eb990a5efcc913876c9ce0cd85ee1da8f0a6c46a5b9613352f870772f9",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Boosty-2.0.0-preview.5.apk",
-          "bytes": 3895742,
-          "sha256": "c9d9cec153fcca829010b20054a4e8ed256a9c6ef4f841c73ea6c31903d3cc30",
+          "file": "Oprawa-Boosty-2.0.0-preview.6.apk",
+          "bytes": 4008656,
+          "sha256": "cf7d10bfdc58345eb33042a74762a9d4623c1b310fc274de3f16b3329f4cd960",
           "minSdk": 26,
           "abis": []
         }
