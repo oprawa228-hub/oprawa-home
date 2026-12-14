@@ -1,6 +1,6 @@
-{"signature":"MEUCICrw9paRCbuIOM4XT4np9iWK8UECpnIka+j05kuBimfEAiEAz1HsnPuP/J1o8e28Pfq65YpAxY2tebdCIX76vPJ7YV8=","catalog":
+{"signature":"MEYCIQDjco1gWkZ5idCsbrL1q/PSGvl7Ek9gxprWpcED7YlC4AIhAI8bvGhEOKRPR62SSrqCWy1jqq+xX70TtEXyVLJj/Qf0","catalog":
 {
-  "revision": 1797288318,
+  "revision": 1797291115,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -58,16 +58,16 @@
       "icon": "tube",
       "wall": 2,
       "package": "ru.oprawa.kinozal",
-      "tag": "v0.4.0-preview.25",
-      "version": "0.4.0-preview.25",
-      "code": 32,
+      "tag": "v0.4.0-preview.26",
+      "version": "0.4.0-preview.26",
+      "code": 33,
       "certificate": "d74ea91d6d45757d15c6dfd988cdfedd4f267e7bc358b5c78136e9450ff7c1d7",
       "preview": true,
       "files": [
         {
-          "file": "OprawaTube-0.4.0-preview.25.apk",
-          "bytes": 7251890,
-          "sha256": "56b6b92e5e1fc7c4aaa641b0f21a2dcbe2b1e9fe303d1108d13aa825920296cc",
+          "file": "OprawaTube-0.4.0-preview.26.apk",
+          "bytes": 7252050,
+          "sha256": "cd455aa655d0e940689fe1731c7c0bfe6aae55e56940a5519e4339e71966b28b",
           "minSdk": 26,
           "abis": [
             "arm64-v8a",
@@ -125,20 +125,20 @@
     {
       "repo": "oprawa-tabs",
       "title": "Oprawa Tabs",
-      "about": "Гитарные табы и аккорды с пульта. Откройте Guitar Pro с телефона по QR-коду или найдите песню на Песни.ру. Замедляйте и повторяйте сложные такты.",
+      "about": "Ищите песни в Guitar Pro, выбирайте гитару или бас и играйте по табам. Замедляйте сложные такты, включайте повтор или открывайте видеоразборы в OprawaTube.",
       "icon": "app",
       "wall": 1,
       "package": "tv.oprawa.tabs",
-      "tag": "v0.1.0-preview.3",
-      "version": "0.1.0-preview.3",
-      "code": 3,
+      "tag": "v0.1.0-preview.4",
+      "version": "0.1.0-preview.4",
+      "code": 4,
       "certificate": "a1be60d866b894aad2f3efd5c0d2cdde69676010df562e534bb2e3eb6600663e",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Tabs-0.1.0-preview.3.apk",
-          "bytes": 4282377,
-          "sha256": "edcca9c781e6493387a5ea9cf2f6b72dbd3aa565280fee4ec4e7f4e274d3b735",
+          "file": "Oprawa-Tabs-0.1.0-preview.4.apk",
+          "bytes": 4306953,
+          "sha256": "c8c4e68e1c331dba36a9b24010625b3c842c06389e4c4fbc862ca112725e4768",
           "minSdk": 26,
           "abis": []
         }
