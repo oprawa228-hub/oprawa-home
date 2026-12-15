@@ -484,6 +484,22 @@
         "tag_name": "v1.0.0"
       }
     ],
+    "oprawa-speed": [
+      {
+        "assets": [
+          {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-speed/releases/download/v0.1.0-preview.1/Oprawa-Speed-0.1.0-preview.1.apk",
+            "digest": "sha256:c784b029b8c535897a74ceba7c2f28afa196d0964d025dc62a154b0ee3ff846f",
+            "name": "Oprawa-Speed-0.1.0-preview.1.apk",
+            "size": 1656580,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.1.0-preview.1"
+      }
+    ],
     "oprawa-tabs": [
       {
         "assets": [
