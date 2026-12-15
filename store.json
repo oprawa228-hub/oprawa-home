@@ -1,6 +1,6 @@
-{"signature":"MEUCIQDziA3w4+zfpxG3OOhm9+PDbKmm/RosLo/VPYfKelDG3wIgKRpW9dTIaAfwbYCR2w19PnCXP/8OpJf1igVhGinzvN4=","catalog":
+{"signature":"MEUCIDr4xf89BaUFWj+xjO6HRbQVl672BR0jwcfGUFOJk0rJAiEAy7fNPPJOEpzZHASWfM0GdjKzudTkknfXseVLsmebhpE=","catalog":
 {
-  "revision": 1797328332,
+  "revision": 1797349244,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -139,6 +139,28 @@
           "file": "Oprawa-Tabs-0.1.0-preview.6.apk",
           "bytes": 49043685,
           "sha256": "df4fcc3d98eee815bcb3ed14f2ff6067f757168e30530e590283d29be04795d6",
+          "minSdk": 26,
+          "abis": []
+        }
+      ]
+    },
+    {
+      "repo": "oprawa-speed",
+      "title": "Oprawa Speed",
+      "about": "Проверьте скорость и задержку на приставке. График покажет просадки и запас для 1080p и 4K. До 30 секунд и 64 МиБ данных за проверку.",
+      "icon": "app",
+      "wall": 2,
+      "package": "tv.oprawa.speed",
+      "tag": "v0.1.0-preview.1",
+      "version": "0.1.0-preview.1",
+      "code": 1,
+      "certificate": "7cbd131984ea0b7f9c0c73d6183db59dbd94b4a0f8c6faef819d4cf2c9ef53b3",
+      "preview": true,
+      "files": [
+        {
+          "file": "Oprawa-Speed-0.1.0-preview.1.apk",
+          "bytes": 1656580,
+          "sha256": "c784b029b8c535897a74ceba7c2f28afa196d0964d025dc62a154b0ee3ff846f",
           "minSdk": 26,
           "abis": []
         }
