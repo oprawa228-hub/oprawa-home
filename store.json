@@ -1,6 +1,6 @@
-{"signature":"MEQCIGQwHmpBQD0O1UE7oXAiy5q1uwqHXLj1oZnNiEDBz4yVAiAUFHTU27luyo8CXr1jsOuphORtniWpS0NZyNpxvnebQA==","catalog":
+{"signature":"MEUCIG4lGBYHfEn+xu8OX4aaIRGrTe2u5WVz667w5auoqFHBAiEAyK5gseBpry7dfmXBqosLvWahgiD9cenbwmwsiuZ+Lxs=","catalog":
 {
-  "revision": 1797293155,
+  "revision": 1797294542,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -125,20 +125,20 @@
     {
       "repo": "oprawa-tabs",
       "title": "Oprawa Tabs",
-      "about": "Играйте по табам Guitar Pro, замедляйте и повторяйте трудные такты. В школе гитары есть этюды и теория, а видеоразборы открываются в гостевом окне OprawaTube.",
+      "about": "Играйте по табам Guitar Pro вместе с группой. В микшере можно выделить свою партию, подобрать тембр или оставить бас и ударные. Есть уроки и видеоразборы.",
       "icon": "app",
       "wall": 1,
       "package": "tv.oprawa.tabs",
-      "tag": "v0.1.0-preview.5",
-      "version": "0.1.0-preview.5",
-      "code": 5,
+      "tag": "v0.1.0-preview.6",
+      "version": "0.1.0-preview.6",
+      "code": 6,
       "certificate": "a1be60d866b894aad2f3efd5c0d2cdde69676010df562e534bb2e3eb6600663e",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Tabs-0.1.0-preview.5.apk",
-          "bytes": 4319241,
-          "sha256": "9d394cc585c3c47ede45e1ec787cbf285cc27eb3075490dc3a31ed4d1e0b0b18",
+          "file": "Oprawa-Tabs-0.1.0-preview.6.apk",
+          "bytes": 49043685,
+          "sha256": "df4fcc3d98eee815bcb3ed14f2ff6067f757168e30530e590283d29be04795d6",
           "minSdk": 26,
           "abis": []
         }
