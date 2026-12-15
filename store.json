@@ -1,6 +1,6 @@
-{"signature":"MEYCIQC5k5A8/4NeMLmVIa3kJApUk8urO+ebSzIMnV+0BnfWwgIhAKjnILOMZ8/uaBVr544PQAVFVkLDbv2Z3d4pWaf0iVPo","catalog":
+{"signature":"MEYCIQDDxARXuddmvV+442nw5064o8YoOYD0fMAwJNBfaEjymgIhANZAxahMqmybAWy1wKC1Kc3Ca6FVYYqYav5BkLSDEujE","catalog":
 {
-  "revision": 1797316296,
+  "revision": 1797320536,
   "apps": [
     {
       "repo": "oprawa-cinema",
@@ -9,16 +9,16 @@
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.18",
-      "version": "0.1.0-preview.18",
-      "code": 18,
+      "tag": "v0.1.0-preview.19",
+      "version": "0.1.0-preview.19",
+      "code": 19,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.18.apk",
-          "bytes": 6154977,
-          "sha256": "ec41424adf8bf2ca0dba91bfb00cf367d70986485c69c1879325fbe60a77160d",
+          "file": "Oprawa-Cinema-0.1.0-preview.19.apk",
+          "bytes": 6176189,
+          "sha256": "2ca78ae7fcd192d29d4ef4c152b6ed0e11c38a45e6e7e3a6520c3bb5ef206e9a",
           "minSdk": 26,
           "abis": []
         }
