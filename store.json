@@ -1,24 +1,24 @@
-{"signature":"MEUCIQDoumvw9TrJJek6OMLXFhu7Hs+sCrZwcxVVQpK5bGBtwgIgc1WPj82INwFwkQd7Wi6zWaNFFYk0znAWozjMMQumhdc=","catalog":
+{"signature":"MEYCIQCsJW10jLibA1WzADofn0cdXDx6CsZ7RQj/Qq+Cg7bcqQIhAJULuwoh+wLcYThXhi7UYnO4f/56JLOs/d31p9FxOxmL","catalog":
 {
-  "revision": 1797471822,
+  "revision": 1797478294,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Обновили карточку фильма, актёрский состав и подбор по теме. Постеры загружаются заранее, отзывы читаются прямо на телевизоре.",
+      "about": "Единый поиск, отдельные карточки режиссёра и актёров, 36 франшиз. Обновили «Открытия», выбор качества и продолжение просмотра.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.24",
-      "version": "0.1.0-preview.24",
-      "code": 24,
+      "tag": "v0.1.0-preview.25",
+      "version": "0.1.0-preview.25",
+      "code": 25,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.24.apk",
-          "bytes": 6309993,
-          "sha256": "7c3a0412b17d2698050cdc8b639a4221e94cc6e3e9a6c06d65f7a3088580e0c3",
+          "file": "Oprawa-Cinema-0.1.0-preview.25.apk",
+          "bytes": 6371069,
+          "sha256": "2f4b09d62882767bee0cec2bb9ea09d81d04dfff97cfe37a57e0cf1d1467278f",
           "minSdk": 26,
           "abis": []
         }
