@@ -1,24 +1,24 @@
-{"signature":"MEYCIQCsJW10jLibA1WzADofn0cdXDx6CsZ7RQj/Qq+Cg7bcqQIhAJULuwoh+wLcYThXhi7UYnO4f/56JLOs/d31p9FxOxmL","catalog":
+{"signature":"MEUCIQDsGXcZ2pJwYR5qVlXubGUNE3RpCrGZYaXNCfymzNOapAIgDxkJEHIqAMVLWkjqwTkUsnj3SO19YGPZMT0gaZykvxE=","catalog":
 {
-  "revision": 1797478294,
+  "revision": 1797481699,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Единый поиск, отдельные карточки режиссёра и актёров, 36 франшиз. Обновили «Открытия», выбор качества и продолжение просмотра.",
+      "about": "Поиск без выбора категории. В «Все раздачи» объединены JacRed и Jackett. При сбое плеер показывает причину и предлагает другую версию.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.25",
-      "version": "0.1.0-preview.25",
-      "code": 25,
+      "tag": "v0.1.0-preview.26",
+      "version": "0.1.0-preview.26",
+      "code": 26,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.25.apk",
-          "bytes": 6371069,
-          "sha256": "2f4b09d62882767bee0cec2bb9ea09d81d04dfff97cfe37a57e0cf1d1467278f",
+          "file": "Oprawa-Cinema-0.1.0-preview.26.apk",
+          "bytes": 6398445,
+          "sha256": "4043be160b66b4cadeb06a1d92c23c1705963fa97c4c8ece7e4d2cbe4b179998",
           "minSdk": 26,
           "abis": []
         }
