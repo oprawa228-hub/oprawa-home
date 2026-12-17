@@ -1,24 +1,24 @@
-{"signature":"MEUCIQDsGXcZ2pJwYR5qVlXubGUNE3RpCrGZYaXNCfymzNOapAIgDxkJEHIqAMVLWkjqwTkUsnj3SO19YGPZMT0gaZykvxE=","catalog":
+{"signature":"MEQCIBqmkLYOkCE9/jxULiMT5V3tgxd5P9Qm7FuSOZaZr+81AiBMEzPuRPn12Rpz3W47gJs/4ghVT8Oxrr/aKbCRFA/emg==","catalog":
 {
-  "revision": 1797481699,
+  "revision": 1797483423,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Поиск без выбора категории. В «Все раздачи» объединены JacRed и Jackett. При сбое плеер показывает причину и предлагает другую версию.",
+      "about": "Плеер распознаёт HDR. Кнопка с солнцем открывает режим «Светлый HDR» и перевод в SDR на совместимых устройствах. Данные видео и экрана — в «О потоке».",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.26",
-      "version": "0.1.0-preview.26",
-      "code": 26,
+      "tag": "v0.1.0-preview.27",
+      "version": "0.1.0-preview.27",
+      "code": 27,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.26.apk",
-          "bytes": 6398445,
-          "sha256": "4043be160b66b4cadeb06a1d92c23c1705963fa97c4c8ece7e4d2cbe4b179998",
+          "file": "Oprawa-Cinema-0.1.0-preview.27.apk",
+          "bytes": 6588566,
+          "sha256": "1f2f8345df5fdb2e36b5b63a1514132cd1ed9bde116ca838c531d590b89c5cc3",
           "minSdk": 26,
           "abis": []
         }
