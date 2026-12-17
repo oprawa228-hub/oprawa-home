@@ -1,11 +1,11 @@
-{"signature":"MEUCIQDlEF38k/W03kKpZ+FiuH8yZ+DOpI3xiuEq9qaLtx4RlwIgAQN+Kt23k9nHm1ZPAXdZGvrHSlr28DJTtNrgQvbsLrc=","catalog":
+{"signature":"MEUCIQDoumvw9TrJJek6OMLXFhu7Hs+sCrZwcxVVQpK5bGBtwgIgc1WPj82INwFwkQd7Wi6zWaNFFYk0znAWozjMMQumhdc=","catalog":
 {
-  "revision": 1797471665,
+  "revision": 1797471822,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "На обложке только просмотр, трейлер и сохранение. Ниже — режиссёр и актёры, отзывы и материалы. Улучшили загрузку постеров и логотипов, уточнили подбор похожих фильмов.",
+      "about": "Обновили карточку фильма, актёрский состав и подбор по теме. Постеры загружаются заранее, отзывы читаются прямо на телевизоре.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
