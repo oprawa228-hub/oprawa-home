@@ -504,6 +504,20 @@
       {
         "assets": [
           {
+            "browser_download_url": "https://github.com/oprawa228-hub/oprawa-tabs/releases/download/v0.1.0-preview.8/Oprawa-Tabs-0.1.0-preview.8.apk",
+            "digest": "sha256:beadca6b030d1479af6c1c63f9ca3ccc7f69957061b039f8d6d01aa714260e1d",
+            "name": "Oprawa-Tabs-0.1.0-preview.8.apk",
+            "size": 89557165,
+            "state": "uploaded"
+          }
+        ],
+        "draft": false,
+        "prerelease": true,
+        "tag_name": "v0.1.0-preview.8"
+      },
+      {
+        "assets": [
+          {
             "browser_download_url": "https://github.com/oprawa228-hub/oprawa-tabs/releases/download/v0.1.0-preview.7/Oprawa-Tabs-0.1.0-preview.7.apk",
             "digest": "sha256:df9cff91b5be072f0729572547c20dea14f927ee1a7bbcb7f7dc285df21ac551",
             "name": "Oprawa-Tabs-0.1.0-preview.7.apk",
