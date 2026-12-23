@@ -1,24 +1,24 @@
-{"signature":"MEQCIBqnlzVxdM+R+Ny+VFuxIEG2njhir7UZDcqZqkIVHItoAiBG697azecMYXnuYFjIy7ix9+qNZaCD+BKOcFhyT44LHg==","catalog":
+{"signature":"MEUCIBI2gt2/lcH/QAzpddbf+IpzJxDO9lWEwnDzNiQH/FqxAiEAniD4qI8ZuRxaUf2G+Br64EQGRyi8DQZKG1hdixT7mHc=","catalog":
 {
-  "revision": 1797539855,
+  "revision": 1798056674,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Плеер распознаёт HDR. Кнопка с солнцем открывает режим «Светлый HDR» и перевод в SDR на совместимых устройствах. Данные видео и экрана — в «О потоке».",
+      "about": "Выберите раздачу один раз на сезон. Следующая серия откроется без повторного поиска. Если серии нет, для неё можно выбрать другую раздачу.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.27",
-      "version": "0.1.0-preview.27",
-      "code": 27,
+      "tag": "v0.1.0-preview.28",
+      "version": "0.1.0-preview.28",
+      "code": 28,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.27.apk",
-          "bytes": 6588566,
-          "sha256": "1f2f8345df5fdb2e36b5b63a1514132cd1ed9bde116ca838c531d590b89c5cc3",
+          "file": "Oprawa-Cinema-0.1.0-preview.28.apk",
+          "bytes": 6633378,
+          "sha256": "e45bd87e1350780c388b54088222d5078c3f385ccc2147d04fddacfc9551958c",
           "minSdk": 26,
           "abis": []
         }
