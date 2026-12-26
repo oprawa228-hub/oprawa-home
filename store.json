@@ -1,24 +1,24 @@
-{"signature":"MEUCIQCM7a1vLrh7hc4M7wNOwrB1nmDMJvYoKCH+XSU4F6jAWQIgHoo+lKnXAJAAHnN6QDadL+/KDPp7YoDfBLbEBgdw7Rc=","catalog":
+{"signature":"MEUCIQDiDzolbf4bZDev8g8mWU1RGUA0zuZdm+2CB3ISNavsMQIgYj0DunOiFWFhu+xgFFMZxmYb6V6d0DJS1/9pFw87+kw=","catalog":
 {
-  "revision": 1798244199,
+  "revision": 1798244500,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Продолжайте с нужной серии. Проверяем совпадение фильма до запуска. В «Моё» остаётся история, включая досмотренное.",
+      "about": "Раздачи на весь сезон из двух источников. Быстрая смена версии фильма, проверка дорожек и подсказки, если под фильтры ничего не подходит.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.29",
-      "version": "0.1.0-preview.29",
-      "code": 29,
+      "tag": "v0.1.0-preview.30",
+      "version": "0.1.0-preview.30",
+      "code": 30,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.29.apk",
-          "bytes": 6651910,
-          "sha256": "34d93a33ac509647ad080dc7d2cd38c338546684e7d31d27a5ca02972e170414",
+          "file": "Oprawa-Cinema-0.1.0-preview.30.apk",
+          "bytes": 6675038,
+          "sha256": "c1dae71ee7450ead7e490b3874b0190abe20e0c26cb5d611496514f3e557b308",
           "minSdk": 26,
           "abis": []
         }
