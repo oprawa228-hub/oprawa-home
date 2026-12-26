@@ -1,24 +1,24 @@
-{"signature":"MEYCIQDsmmJMx04mJhV9C/E0ti8e10Ee3FETkQaA5rBpEy8t4AIhAOBuvwNkMjemZqPdq5HSWugTdZC7PVvDNyE7fE1erNQq","catalog":
+{"signature":"MEUCIQD23P5lrO3J3m26QCuPGdLlXE9dx6fa3MEOUnRGNLcllgIgL73S8smvVNUfn30uHa2xOS+0XcNub2D2nMiK0gX6vbY=","catalog":
 {
-  "revision": 1798246349,
+  "revision": 1798248926,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Постеры возвращаются после сбоя, меню остаётся на месте. Длинное описание читается целиком. На паузе плеер реже перерисовывает панель.",
+      "about": "На главной шесть рекомендаций с краткими причинами. Начатый фильм переходит в «Сейчас смотрю», остальные пять остаются на местах.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.31",
-      "version": "0.1.0-preview.31",
-      "code": 31,
+      "tag": "v0.1.0-preview.32",
+      "version": "0.1.0-preview.32",
+      "code": 32,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.31.apk",
-          "bytes": 6681914,
-          "sha256": "16b5e51d627d1aa92de2d154fabed48d0badf584ff8a857f5e89250d8d7e875f",
+          "file": "Oprawa-Cinema-0.1.0-preview.32.apk",
+          "bytes": 6707038,
+          "sha256": "faee0339301f9ab1239df010a9dddf599e1459aeaaba4bcf8627400902f38d09",
           "minSdk": 26,
           "abis": []
         }
