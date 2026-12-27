@@ -1,24 +1,24 @@
-{"signature":"MEYCIQDyO/7/sR+907xBhKw8x5SanFb2DN1o98kdVi8At1FdBwIhAP1SNlzlQeFhS2VYwUCVu6yld/OPVTKE4xoC94TJNFUk","catalog":
+{"signature":"MEQCICiVhjiy73xVrTmh8c4ZiBsRYGcfKS2k2UigyCTM1hF3AiA7WwdIuYJLhxTD454j097qX8OfM0JF0qG0M212+ahQYw==","catalog":
 {
-  "revision": 1798409686,
+  "revision": 1798413973,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "На главной шесть рекомендаций с краткими причинами. Начатый фильм переходит в «Сейчас смотрю», остальные пять остаются на местах.",
+      "about": "При сбое Dolby Vision Cinema использует совместимый слой HDR10 того же видео. Подсказки о совместимости раздач для фильмов и сериалов.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.32",
-      "version": "0.1.0-preview.32",
-      "code": 32,
+      "tag": "v0.1.0-preview.32.1",
+      "version": "0.1.0-preview.32.1",
+      "code": 33,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.32.apk",
-          "bytes": 6707038,
-          "sha256": "faee0339301f9ab1239df010a9dddf599e1459aeaaba4bcf8627400902f38d09",
+          "file": "Oprawa-Cinema-0.1.0-preview.32.1.apk",
+          "bytes": 6723930,
+          "sha256": "b98de1e7c59e9c20319b527231841858dc969053273277831e45e0cfd5f87678",
           "minSdk": 26,
           "abis": []
         }
