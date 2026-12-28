@@ -1,24 +1,24 @@
-{"signature":"MEUCIQDUQTml+G6rQkfjgc20QPSwJRL3AADJEK/3hc85Sg9aGQIgF42Y44SeJ4yBe7HFEbJDI2DWHVSj/YPEx8pE+IzouzY=","catalog":
+{"signature":"MEYCIQDX2IsElH9/+YTp1biV027DCwgJkxEW65NAcGKrBc2+VwIhAIhQmeUn5KvqnS9h3n0fkeJ3eoJkeTKadCIfCvIMs9IX","catalog":
 {
-  "revision": 1798493273,
+  "revision": 1798496362,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Оценки со значками на главной и в карточках. При долгой загрузке видны скорость и запас видео. Язык дорожки виден и при сведении в стерео.",
+      "about": "Сдвиг субтитров и повтор реплики. При смене раздачи сверяем качество, оригинальный звук и русские субтитры до перехода с прежней позиции.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.32.3",
-      "version": "0.1.0-preview.32.3",
-      "code": 35,
+      "tag": "v0.1.0-preview.32.4",
+      "version": "0.1.0-preview.32.4",
+      "code": 36,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.32.3.apk",
-          "bytes": 6741738,
-          "sha256": "6f6d33b0692cb621f253bc79d795ca40e3c8166edad6a0b15c8a0c24f3fe622c",
+          "file": "Oprawa-Cinema-0.1.0-preview.32.4.apk",
+          "bytes": 6775954,
+          "sha256": "436f2991c0c51d31445dd8ff596b69db3d9a6ee6b2ca77f79696cab5e023ea2a",
           "minSdk": 26,
           "abis": []
         }
