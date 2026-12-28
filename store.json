@@ -1,24 +1,24 @@
-{"signature":"MEQCICiVhjiy73xVrTmh8c4ZiBsRYGcfKS2k2UigyCTM1hF3AiA7WwdIuYJLhxTD454j097qX8OfM0JF0qG0M212+ahQYw==","catalog":
+{"signature":"MEUCIQCraucOIQouRnS3OuyXPTSwX7DUPHWzQWjWyoRuv/p0JwIgBpPnl2d/UPutjDyHnDXpqQldwVZnB8P2jyqWJZJd+RI=","catalog":
 {
-  "revision": 1798413973,
+  "revision": 1798416531,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "При сбое Dolby Vision Cinema использует совместимый слой HDR10 того же видео. Подсказки о совместимости раздач для фильмов и сериалов.",
+      "about": "Если погас экран, удерживайте ОК 2 секунды. В настройках можно выбрать HDR10 без Dolby Vision или совместимый вывод в SDR на Android 13 и новее.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.32.1",
-      "version": "0.1.0-preview.32.1",
-      "code": 33,
+      "tag": "v0.1.0-preview.32.2",
+      "version": "0.1.0-preview.32.2",
+      "code": 34,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.32.1.apk",
-          "bytes": 6723930,
-          "sha256": "b98de1e7c59e9c20319b527231841858dc969053273277831e45e0cfd5f87678",
+          "file": "Oprawa-Cinema-0.1.0-preview.32.2.apk",
+          "bytes": 6732478,
+          "sha256": "c36a5e26c3febee543d8f050cfedbfaa9e321b7099bf0ef9b974d5e9b44f09ad",
           "minSdk": 26,
           "abis": []
         }
