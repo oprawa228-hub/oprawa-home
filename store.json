@@ -1,24 +1,24 @@
-{"signature":"MEYCIQDX2IsElH9/+YTp1biV027DCwgJkxEW65NAcGKrBc2+VwIhAIhQmeUn5KvqnS9h3n0fkeJ3eoJkeTKadCIfCvIMs9IX","catalog":
+{"signature":"MEUCIE06BFZVULRezUEMFatQlRvhKOWz2IK5RTU0aNPnUYUnAiEA/TUW9SuVvw65tHRagvRz9PneURU0xhF5uOjIlumtlzQ=","catalog":
 {
-  "revision": 1798496362,
+  "revision": 1798512589,
   "apps": [
     {
       "repo": "oprawa-cinema",
       "title": "Oprawa Cinema",
-      "about": "Сдвиг субтитров и повтор реплики. При смене раздачи сверяем качество, оригинальный звук и русские субтитры до перехода с прежней позиции.",
+      "about": "Кинодневник и личная библиотека в «Моё». Оценивайте фильмы и серии, сравнивайте пересмотры, записывайте впечатления в Telegram и сохраняйте их в Notion.",
       "icon": "lampa",
       "wall": 3,
       "package": "tv.oprawa.cinema",
-      "tag": "v0.1.0-preview.32.4",
-      "version": "0.1.0-preview.32.4",
-      "code": 36,
+      "tag": "v0.1.0-preview.33",
+      "version": "0.1.0-preview.33",
+      "code": 37,
       "certificate": "daf7b1e4fb2ef65adff46a9273cb6ee67fc755d990bea4b8be275e761db6c14b",
       "preview": true,
       "files": [
         {
-          "file": "Oprawa-Cinema-0.1.0-preview.32.4.apk",
-          "bytes": 6775954,
-          "sha256": "436f2991c0c51d31445dd8ff596b69db3d9a6ee6b2ca77f79696cab5e023ea2a",
+          "file": "Oprawa-Cinema-0.1.0-preview.33.apk",
+          "bytes": 6891994,
+          "sha256": "4be7d6473a7365952e774f68b52025b1c72165c3ec51c247b907d64f48860f48",
           "minSdk": 26,
           "abis": []
         }
